@@ -1,0 +1,52 @@
+[
+  {
+    "title": "The Power of Now",
+    "author": "Eckhart Tolle",
+    "image": "https://images-na.ssl-images-amazon.com/images/I/41WIbflfW4L._SX331_BO1,204,203,200_.jpg"
+  },
+  {
+    "title": "Emotional Intelligence 2.0",
+    "author": "Travis Bradberry",
+    "image": "https://images-na.ssl-images-amazon.com/images/I/41T8tYMQF5L._SX331_BO1,204,203,200_.jpg"
+  },
+  {
+    "title": "The Gifts of Imperfection",
+    "author": "Brené Brown",
+    "image": "https://images-na.ssl-images-amazon.com/images/I/41hYp5aYo0L._SX331_BO1,204,203,200_.jpg"
+  },
+  {
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "image": "https://images-na.ssl-images-amazon.com/images/I/51-uspgqWIL._SX329_BO1,204,203,200_.jpg"
+  },
+  {
+    "title": "Daring Greatly",
+    "author": "Brené Brown",
+    "image": "https://images-na.ssl-images-amazon.com/images/I/41zKZbr3m8L._SX331_BO1,204,203,200_.jpg"
+  },
+  {
+    "title": "Man's Search for Meaning",
+    "author": "Viktor E. Frankl",
+    "image": "https://images-na.ssl-images-amazon.com/images/I/41HXxYz7c-L._SX322_BO1,204,203,200_.jpg"
+  },
+  {
+    "title": "Think Like a Monk",
+    "author": "Jay Shetty",
+    "image": "https://images-na.ssl-images-amazon.com/images/I/41A4mjpwhXL._SX331_BO1,204,203,200_.jpg"
+  },
+  {
+    "title": "The Happiness Advantage",
+    "author": "Shawn Achor",
+    "image": "https://images-na.ssl-images-amazon.com/images/I/51fepn6qzzL._SX324_BO1,204,203,200_.jpg"
+  },
+  {
+    "title": "Self-Compassion",
+    "author": "Kristin Neff",
+    "image": "https://images-na.ssl-images-amazon.com/images/I/41q9fscX17L._SX331_BO1,204,203,200_.jpg"
+  },
+  {
+    "title": "You Are Here",
+    "author": "Thich Nhat Hanh",
+    "image": "https://images-na.ssl-images-amazon.com/images/I/41OqFTsY06L._SX331_BO1,204,203,200_.jpg"
+  }
+]

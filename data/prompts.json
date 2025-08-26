@@ -1,0 +1,33 @@
+{
+  "mindfulness": [
+    "Take a deep breath in and slowly exhale.",
+    "Focus on the present moment for one minute.",
+    "Relax your shoulders and unclench your jaw.",
+    "Close your eyes and listen to the sounds around you.",
+    "Breathe in for 4 seconds, hold for 4 seconds, and breathe out for 6 seconds."
+  ],
+  "gratitude": [
+    "Name one thing you're grateful for today.",
+    "Think about a person who made your day better.",
+    "Recall a moment from this week that made you smile.",
+    "Write down three small things you appreciate in your life."
+  ],
+  "journaling": [
+    "What emotion did you feel most strongly today?",
+    "What is one challenge you faced and how did you handle it?",
+    "Write about a small win you experienced today.",
+    "Describe a situation where you felt calm and at peace."
+  ],
+  "positive_memory": [
+    "Remember the last time you achieved something you worked hard for.",
+    "Think about a compliment someone gave you recently.",
+    "Recall a time when you laughed uncontrollably.",
+    "Visualize a moment where you felt proud of yourself."
+  ],
+  "challenges": [
+    "Show gratitude to one person today.",
+    "Write down three things you did well today.",
+    "Try a 5-minute walk in silence and observe your thoughts.",
+    "Send a kind message to a friend or family member."
+  ]
+}

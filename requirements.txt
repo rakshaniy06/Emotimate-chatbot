@@ -1,0 +1,32 @@
+# Web app framework
+streamlit
+
+# LLM orchestration
+langchain
+langchain-community
+
+# Ollama integration
+ollama
+
+# Data handling
+pandas
+matplotlib
+requests
+
+# Database
+sqlalchemy
+
+# Sentiment / text analysis
+vaderSentiment
+textblob
+
+# Optional: for audio output (you can comment/remove if not needed)
+# gTTS
+
+# Backend utils
+fastapi
+uvicorn
+pymongo
+firebase-admin
+faiss-cpu
+openai  # optional fallback if you ever want OpenAI models
